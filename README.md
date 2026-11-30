@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./readme_banner.png" alt="Banner" width="100%">
+  <img src="./_banner.png" alt="Banner" width="100%">
 
   <h1>Hey, I'm Rakibul Islam 👋</h1>
 
